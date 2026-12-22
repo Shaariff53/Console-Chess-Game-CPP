@@ -31,8 +31,8 @@ Black's turn. Enter move (e.g., e2 e4):
 Requires a C++11 compiler. CMake 3.10+ is optional.
 
 ```bash
-git clone https://github.com/Shaariff53/Console-Chess.git
-cd Console-Chess
+git clone https://github.com/Shaariff53/Console-Chess-Game-CPP.git
+cd Console-Chess-Game-CPP
 g++ -std=c++11 -o chess src/chess.cpp
 ./chess
 ```
