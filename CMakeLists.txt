@@ -15,5 +15,10 @@ endif()
 # Create the executable
 add_executable(chess src/chess.cpp)
 
+# Tests
+enable_testing()
+add_executable(chess_tests tests/test_chess.cpp)
+add_test(NAME chess_tests COMMAND chess_tests)
+
 # Installation rules (optional)
 install(TARGETS chess DESTINATION bin)
